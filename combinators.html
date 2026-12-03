@@ -1,0 +1,95 @@
+
+
+<!--<html>
+<head>
+<style>
+div p         /* p is descendant of div*/
+ {   
+  background-color: yellow;
+}
+</style>
+</head>
+<body>
+<div>
+  <p>Paragraph 1 in the div.</p>
+  <p>Paragraph 2 in the div.</p>
+  <section><p>Paragraph 3 in the div.</p></section>
+</div>
+</body>
+</html>-->
+
+<!--<html>
+  <head>
+    <style>
+div > p      /* p is child  of div*/
+{
+  background-color: yellow;
+}
+</style>
+</head>
+<body>
+<div>
+  <p>Paragraph 1 in the div.</p>
+  <p>Paragraph 2 in the div.</p>
+  <section>    
+    <p>Paragraph 3 in the div (inside a section element).</p>
+  </section>
+  <p>Paragraph 4 in the div.</p>
+</div>
+
+    </body>
+</html> -->
+
+<!--<html>
+  <head>
+    <style>
+div + p    /* p is adjacent sibling of div*/
+{
+
+  background-color: yellow;
+}
+</style>
+</head>
+  <body>
+
+<div>
+  <p>Paragraph 1 in the div.</p>
+  <p>Paragraph 2 in the div.</p>
+</div>
+<p>Paragraph 3. After a div.</p>
+<p>Paragraph 4. After a div.</p>
+<div>
+  <p>Paragraph 5 in the div.</p>
+  <p>Paragraph 6 in the div.</p>
+</div>
+
+<p>Paragraph 7. After a div.</p>
+<p>Paragraph 8. After a div.</p>
+
+  <p>Paragraph 1 in the div.</p>
+  <p>Paragraph 2 in the div.</p>
+  <section>    
+    <p>Paragraph 3 in the div (inside a section element).</p>
+  </section>
+  <p>Paragraph 4 in the div.</p>
+</div>
+
+  </body>
+</html> -->
+
+<html>
+<head>
+    <style>
+div ~ p    /* p is adjacent sibling of div*/
+{
+
+  background-color: yellow;
+}
+</style>
+</head>
+<body>
+  <div>   <p>Paragraph 2.</p> </div>      <!--  general sibling selector -->
+<p>Paragraph 3.</p>     
+     <code>Some code.</code>
+<p>Paragraph 4.</p>  
+</html>

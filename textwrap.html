@@ -1,0 +1,55 @@
+<<!DOCTYPE html>
+<html>
+<head>
+    <title>Text Wrapping and Breaking</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+
+        .box {
+            width: 200px;
+            border: 2px solid black;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* Text Wrap */
+        .wrap {
+            white-space: normal;
+        }
+
+        /* No Wrap */
+        .nowrap {
+            white-space: nowrap;
+        }
+
+        /* Text Break */
+        .break {
+            word-break: break-all;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>1. Text Wrap</h2>
+    <div class="box wrap">
+        This is an example of text wrapping automatically
+        into the next line.
+    </div>
+
+    <h2>2. No Wrap</h2>
+    <div class="box nowrap">
+        This is an example of text that will stay in one line.
+    </div>
+
+    <h2>3. Text Break</h2>
+    <div class="box break">
+        ThisIsAVeryLongWordThatWillBreakIntoMultipleLines
+    </div>
+
+</body>
+</html>
