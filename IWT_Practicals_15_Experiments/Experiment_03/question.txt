@@ -1,0 +1,3 @@
+Experiment 03: Build a department webpage using semantic HTML5 elements such as <header>, <footer>, <nav>, <aside>, <section>, <article>.
+
+Aim: Build a department webpage using semantic HTML5 elements such as <header>, <footer>, <nav>, <aside>, <section>, <article>.

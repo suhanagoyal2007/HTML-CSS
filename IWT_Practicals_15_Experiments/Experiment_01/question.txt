@@ -1,0 +1,94 @@
+Experiment 01: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+
+Experiment No. 1.
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+Client-Server Architecture
+Definition:
+Client-server architecture is a network architecture in which a client sends a request to a server, and the server processes the request and sends a response back to the client.
+Example: When you open YouTube in your browser, your browser requests videos and other data from YouTube's servers, which send the required information back.
+Diagram of Client-Server Architecture
+Client
+Web browser / User device
+
+↓ Request
+
+↑ Response
+
+Server
+Processes requests and returns data
+
+Components of Client-Server Architecture
+1. Client: The device or application that requests a service, such as a web browser or mobile app.
+2. Server: A computer or software that receives and processes client requests.
+3. Network: Connects the client and server through the internet or a local network.
+4. Protocol: Rules for communication, such as HTTP and HTTPS.
+5. Database: Stores information that the server may retrieve or update.
+How does it work?
+1. The user enters a website address in the browser.
+2. The client sends a request to the server.
+3. The server receives and processes the request.
+4. The server retrieves the required data, if necessary.
+5. The server sends a response to the client.
+6. The browser displays the webpage or requested information.
+Types of Client-Server Architecture
+- Two-tier architecture: The client communicates directly with the server or database server.
+- Three-tier architecture: Consists of a presentation layer (client), application layer (business logic), and data layer (database).
+- N-tier architecture: Uses multiple layers or services to handle complex applications.
+Advantages
+- Centralized data management.
+- Easy sharing of resources.
+- Better control over data access and security.
+- Easier maintenance and updates.
+- Supports multiple clients simultaneously.
+Disadvantages
+- If the server fails, its services may become unavailable.
+- Requires network connectivity for remote services.
+- Servers can become overloaded when many clients connect.
+- Setting up and maintaining servers can be expensive.
+Real-life examples
+- Online shopping websites.
+- Banking applications.
+- Email services.
+- Social media platforms.
+- College student portals.
+Conclusion: Client-server architecture is the foundation of most modern web applications. It allows clients to request services and servers to process those requests and return the required information over a network.
+
+http requests and responses observer by developer tool
+
+Observe HTTP Requests and Responses Using Browser Developer Tools
+Aim
+To observe HTTP requests and responses using browser Developer Tools and understand how a web browser communicates with a web server.
+1. What are HTTP Requests and Responses?
+- HTTP Request: A message sent by the client (browser) to the server to request a webpage or other resource.
+- HTTP Response: A message sent by the server back to the browser containing the requested data or an error message.
+2. Procedure
+
+Step 1: Open a website
+Open Google Chrome or Microsoft Edge and visit https://example.com.
+
+Step 2: Open Developer Tools
+Press F12 or Ctrl + Shift + I. Select the Network tab.
+
+Step 3: Capture requests
+Reload the page using Ctrl + R. The Network tab will display requests for HTML, CSS, JavaScript, images, and other resources.Step 4: Inspect HTTP details
+Click a request and select Headers. Observe the Request URL, Request Method, Status Code, and response headers.
+
+Step 5: View the response
+Select Response or Preview to see the data returned by the server.
+
+3. Observations
+Field	Example	Meaning
+Request Method	GET	Requests a resource
+Request URL	https://example.com/	Address of the requested resource
+Status Code	200 OK	Request was successful
+Content-Type	text/html	Response contains HTML
+Response Body	HTML code	Content returned by the server
+These are typical example values; your actual observations may differ.
+4. Common HTTP Status Codes
+- 200 OK: Request successful.
+- 301 Moved Permanently: Resource has moved to a new URL.
+- 404 Not Found: Requested resource does not exist.
+- 500 Internal Server Error: An error occurred on the server.
+5. Result
+HTTP requests and responses were observed using the browser's Developer Tools. The Network tab helped identify request methods, URLs, status codes, response headers, and response content.
+Conclusion: Browser Developer Tools are useful for understanding client-server communication and troubleshooting website loading problems.

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Chitkara University</title>
+</head>
+
+<body bgcolor="#E6E6FA">
+
+    <a href="#main">Skip to main content</a>
+    <header>
+        <center>
+        <h1 align="center">Chitkara University Student Portal</h1>
+        </center>
+        <p>Course information, campus updates, and student support.</p>
+<img src="chitkara.png"
+             alt="Chitkara University logo"
+             width="190"
+             align="right">
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#notices">Notices</a></li>
+                <li><a href="#support">Student support</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <section id="overview">
+            <h2>Welcome to the Student Portal</h2>
+            <p>
+                Welcome to Chitkara University. Use this portal to
+                explore your courses, check campus notices, and
+                contact student support.
+            </p>
+        </section>
+
+        <section id="courses">
+            <h3>Current courses</h3>
+
+            <table border="1">
+                <caption>Courses and instructors</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Course</th>
+                        <th scope="col">Instructor</th>
+                        <th scope="col">Room</th>
+                        <th scope="col">Course Information</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Introduction to Programming</td>
+                        <td>Dr. Mehta</td>
+                        <td>Lab 204</td>
+                        <td>Learn coding basics.</td>
+                    </tr>
+
+                    <tr>
+                        <td>Computer Fundamentals</td>
+                        <td>Prof. Kaur</td>
+                        <td>Room 108</td>
+                        <td>Understand Computer System.</td>
+                    </tr>
+
+                    <tr>
+                        <td>Communication Skills</td>
+                        <td>Ms. Sharma</td>
+                        <td>Room 305</td>
+                        <td>Improve speaking and writing.</td>
+                    </tr>
+
+                    <tr>
+                        <td>Mathematics for Computing</td>
+                        <td>Dr. Singh</td>
+                        <td>Room 212</td>
+                        <td>Develop problem-solving skills.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+ <section id="notices">
+        </section>
+ <section id="support">
+            <h3>Contact Student Support</h3>
+
+            <p>
+                Fields marked "Required" must be completed.
+                Your browser will announce any invalid entries.
+            </p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Send a question</legend>
+
+                    <table width="100%">
+                        <tbody>
+                            <tr>
+
+                                <!-- LEFT SIDE: CONTACT FORM -->
+
+                                <td width="50%" valign="top">
+
+                                    <label for="name">Your name —                                 Required</label>
+                                    <br>
+
+            <input type="text” id="name”   name="name"
+                autocomplete="name" required><br><br>
+
+                                    <label for="email">
+                                        Email address — Required
+                                    </label>
+                                    <br>
+
+                                    <input
+                                        type="email"
+                                        id="email"
+                                        name="email"
+                                        autocomplete="email"
+                                        required
+                                    >
+
+                                    <br><br>
+
+                                    <label for="topic">
+                                        Question topic — Required
+                                    </label>
+                                    <br>
+
+                                    <select id="topic"
+                                        name="topic"
+                                       required >
+                                        <option value="">
+                                            Choose a topic
+                                        </option>
+
+                                        <option value="courses">
+                                            Courses
+                                        </option>
+
+                                        <option value="schedule">
+                                            Schedule
+                                        </option>
+
+                                        <option value="campus">
+                                            Campus services
+                                        </option>
+
+                                        <option value="other">
+                                            Other
+                                        </option>
+                                    </select>
+
+                                    <br><br>
+
+                                    <label for="message">
+                                        Your message — Required
+                                    </label>
+                                    <br>
+
+                                    <textarea
+                                        id="message"
+                                        name="message"
+                                        rows="3"
+                                        cols="25"
+                                        required
+                                    ></textarea>
+
+                                    <br><br>
+
+                                    <button type="submit">
+                                        Submit question
+                                    </button>
+
+                                    <button type="reset">
+                                        Clear form
+                                    </button>
+
+                                </td>
+
+                                <!-- RIGHT SIDE: STUDENT SUPPORT -->
+
+                                <td width="50%" valign="top">
+
+                                    <h3>Need help?</h3>
+
+                                    <img
+                                        src="need help.png"
+                                        alt="Need help"
+                                        width="100"
+                                        height="50"
+                                    >
+
+                                    <h3>Student Support</h3>
+
+                                    <p><font size="4">
+                                        Monday–Friday,
+                                        9:00 a.m.–5:00 p.m.
+                                    </p>
+
+                                    <p>
+                                        Email:
+                                        <a href="mailto:student.support@chitkara.edu.in">
+                                            student.support@chitkara.edu.in
+                                        </a>
+                                    </p>
+
+                                    <p font size="4">
+                                        We usually reply within
+                                        one business day.
+                                    </p>
+
+                                </td>
+
+                            </tr>
+                        </tbody>
+                    </table>
+
+                </fieldset>
+
+            </form>
+        </section>
+
+    </main>
+</body>
+</html>

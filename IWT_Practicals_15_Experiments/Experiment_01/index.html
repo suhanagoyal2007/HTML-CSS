@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client–Server and HTTP Requests</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; color: #26334a; background: #f1f5fb; }
+    header { padding: 28px 20px; color: white; text-align: center; background: linear-gradient(120deg, #183b63, #6650a4); }
+    main { max-width: 1000px; margin: auto; padding: 22px; }
+    section { margin: 16px 0; padding: 20px; border-radius: 12px; background: white; box-shadow: 0 4px 14px #1b315015; }
+    h2 { color: #254c78; }
+    li, p { line-height: 1.7; }
+    code { color: #a32651; }
+    .flow { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; }
+    .step { padding: 16px; border-radius: 10px; background: #e8f0ff; text-align: center; }
+    .arrow { color: #e94560; font-size: 1.5rem; font-weight: bold; }
+    footer { padding: 14px; color: white; text-align: center; background: #183b63; }
+    @media (max-width: 600px) { .flow { flex-direction: column; } .arrow { transform: rotate(90deg); } }
+  </style>
+</head>
+<body>
+  <header><h1>Client–Server Architecture</h1><p>How a browser requests and receives a webpage</p></header>
+  <main>
+    <section><h2>What are the client and server?</h2><p>A <strong>client</strong> is the browser or device that asks for information. A <strong>server</strong> is a computer or program that receives requests, processes them, and sends back resources such as HTML, CSS, images, or data.</p></section>
+    <section><h2>The request and response cycle</h2><div class="flow"><div class="step"><strong>1. Client</strong><br>Browser asks for a page</div><span class="arrow">→</span><div class="step"><strong>2. Request</strong><br>HTTP or HTTPS message</div><span class="arrow">→</span><div class="step"><strong>3. Server</strong><br>Finds or creates the resource</div><span class="arrow">→</span><div class="step"><strong>4. Response</strong><br>Returns content and status</div></div><p>The browser then uses the response to display the webpage.</p></section>
+    <section><h2>Inspect a request in browser tools</h2><ol><li>Open a webpage in your browser.</li><li>Open Developer Tools and select the <strong>Network</strong> tab.</li><li>Reload the page and select a request.</li><li>Observe its method, URL, request headers, status code, response headers, size, and timing.</li></ol><p>Common methods include <code>GET</code> for retrieving data and <code>POST</code> for sending data. Common status codes include <code>200</code> (success), <code>404</code> (not found), and <code>500</code> (server error).</p></section>
+    <section><h2>What to record</h2><p>For your practical observation, note one request URL, its method, status code, content type, response size, and approximate loading time. Your exact values will depend on the page you inspect.</p></section>
+  </main>
+  <footer>Experiment 1 · Introduction to Web Technologies</footer>
+</body>
+</html>

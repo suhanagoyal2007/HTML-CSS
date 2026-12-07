@@ -1,0 +1,18 @@
+/* External stylesheet for Experiment 12: student profile */
+* { box-sizing: border-box; }
+body { margin: 0; padding: 24px; font-family: Arial, sans-serif; color: #26334a; background: #eef3fa; line-height: 1.6; }
+.container { max-width: 1000px; margin: auto; overflow: hidden; background: white; border: 1px solid #d8e1ee; border-radius: 16px; box-shadow: 0 8px 24px #183b6318; }
+.header { padding: 28px 20px; text-align: center; color: white; background: linear-gradient(135deg, #183b63, #6b55a2); }
+.profile-image img { width: 130px; height: 130px; object-fit: cover; border: 4px solid white; border-radius: 50%; }
+.student-name { margin: 10px 0 0; font-size: 30px; }
+.student-designation, .college-name { margin: 4px 0; }
+.section { margin: 18px; padding: 18px; background: #f8faff; border: 1px solid #dce5f1; border-radius: 10px; }
+.section h2 { color: #1e4774; border-bottom: 2px solid #d7e2f0; padding-bottom: 6px; }
+.details p { margin: 7px 0; }
+.skills { display: flex; flex-wrap: wrap; gap: 8px; }
+.skill { padding: 5px 12px; color: #174875; background: #e4f1ff; border-radius: 20px; }
+.project-card { margin: 10px 0; padding: 12px; background: white; border-left: 4px solid #d34d67; border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 9px; border: 1px solid #d8e1ee; text-align: left; }
+th { color: white; background: #294e78; }
+.footer { padding: 14px; color: white; text-align: center; background: #20385e; }
