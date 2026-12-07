@@ -1,0 +1,3 @@
+Experiment 07: To enhance the registration form using required, pattern, minlength, maxlength, email, and other HTML5 validation attributes.
+
+Aim: To enhance the registration form using required, pattern, minlength, maxlength, email, and other HTML5 validation attributes.

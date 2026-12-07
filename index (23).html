@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Engineering CSS Practical</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="ques11.css">
+
+    <!-- Internal CSS -->
+    <style>
+
+        /* Element Selector */
+        h2 {
+            color: #163a70;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* Class Selector */
+        .intro {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #444;
+            text-align: justify;
+        }
+
+        /* ID Selector */
+        #highlight {
+            background-color: #eaf2ff;
+            border-left: 5px solid #2563eb;
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        /* Group Selector */
+        h3, h4 {
+            color: #163a70;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            border: 1px solid #888;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>WEB TECHNOLOGY LABORATORY</h1>
+        <p>Engineering Practical - HTML5 and CSS3</p>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#types">Types of CSS</a>
+        <a href="#selectors">Selectors</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="home">
+
+        <section class="content-section">
+
+            <h2>Introduction to CSS</h2>
+
+            <p class="intro">
+                Cascading Style Sheets (CSS) is a stylesheet
+                language used to control the appearance and
+                presentation of HTML documents. It provides
+                features such as colors, fonts, spacing,
+                borders, layouts and responsive designs.
+            </p>
+
+            <div id="highlight">
+                <h3>Objective of This Experiment</h3>
+                <p>
+                    To demonstrate the implementation of
+                    Inline CSS, Internal CSS and External CSS
+                    along with selectors, colors, units and
+                    typography.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- Types of CSS -->
+        <section class="content-section" id="types">
+
+            <h2>Types of CSS</h2>
+
+            <div class="card">
+                <h3>1. Inline CSS</h3>
+
+                <p style="color: #dc2626;
+                          font-size: 19px;
+                          font-weight: bold;">
+                    This paragraph demonstrates Inline CSS.
+                </p>
+
+                <p>
+                    Inline CSS is applied directly to an
+                    individual HTML element.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>2. Internal CSS</h3>
+
+                <p class="internal-demo">
+                    This paragraph demonstrates Internal CSS.
+                </p>
+
+                <p>
+                    Internal CSS is defined inside the
+                    style element in the HTML document.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>3. External CSS</h3>
+
+                <p class="external-demo">
+                    This paragraph demonstrates External CSS.
+                </p>
+
+                <p>
+                    External CSS is maintained in a separate
+                    stylesheet and linked to HTML.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- CSS Selectors -->
+        <section class="content-section" id="selectors">
+
+            <h2>CSS Selectors Demonstration</h2>
+
+            <div class="selector-box">
+                <h4>Element Selector</h4>
+                <p>Used to select HTML elements by tag name.</p>
+            </div>
+
+            <div class="selector-box special-class">
+                <h4>Class Selector</h4>
+                <p>Used to select elements having the same class.</p>
+            </div>
+
+            <div class="selector-box">
+                <h4>ID Selector</h4>
+                <p>Used to select a unique element using its ID.</p>
+            </div>
+
+            <div class="selector-box">
+                <h4>Universal Selector</h4>
+                <p>Used to apply styles to all HTML elements.</p>
+            </div>
+
+        </section>
+
+        <!-- Typography -->
+        <section class="content-section">
+
+            <h2>Typography and Text Styling</h2>
+
+            <p class="bold-text">This is bold text.</p>
+
+            <p class="italic-text">This is italic text.</p>
+
+            <p class="underline-text">
+                This is underlined text.
+            </p>
+
+            <p class="uppercase-text">
+                This text is converted into uppercase.
+            </p>
+
+            <p class="shadow-text">
+                CSS Text Shadow Demonstration
+            </p>
+
+        </section>
+
+        <!-- Units Demonstration -->
+        <section class="content-section">
+
+            <h2>CSS Measurement Units</h2>
+
+            <div class="unit-px">Width specified in pixels (px)</div>
+
+            <div class="unit-percent">
+                Width specified in percentage (%)
+            </div>
+
+            <div class="unit-rem">
+                Font size specified using rem
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section class="content-section" id="contact">
+
+            <h2>Student Information</h2>
+
+            <form>
+                <label>Student Name:</label>
+                <input type="text" placeholder="Enter your name">
+
+                <br><br>
+
+                <label>Roll Number:</label>
+                <input type="text" placeholder="Enter roll number">
+
+                <br><br>
+
+                <button type="button">Submit</button>
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Web Technology Laboratory | Engineering Practical</p>
+        <p>Designed using HTML5 and CSS3</p>
+    </footer>
+
+</body>
+</html>

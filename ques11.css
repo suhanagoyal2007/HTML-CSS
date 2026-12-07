@@ -1,0 +1,19 @@
+/* External stylesheet for Experiment 11: CSS basics */
+* { box-sizing: border-box; }
+body { margin: 0; padding: 20px; font-family: Arial, sans-serif; color: #26334a; background: #eef3fa; line-height: 1.6; }
+header { padding: 24px; color: white; text-align: center; background: linear-gradient(135deg, #173c63, #7050a5); border-radius: 12px; }
+nav { padding: 12px; margin: 12px 0; text-align: center; background: #20385e; border-radius: 8px; }
+nav a { margin: 0 10px; color: white; text-decoration: none; }
+main { max-width: 1000px; margin: auto; }
+.content-section, .card, .selector-box { margin: 16px 0; padding: 18px; background: white; border: 1px solid #d5dfed; border-radius: 10px; }
+.internal-demo { color: #17805b; font-style: italic; }
+.external-demo { padding: 10px; color: #6b42a0; background: #f5efff; }
+.unit-px { font-size: 18px; }
+.unit-rem { font-size: 1.2rem; }
+.unit-percent { width: 80%; padding: 8px; background: #e7f3ff; }
+.bold-text { font-weight: bold; }
+.italic-text { color: #087f8c; font-style: italic; }
+.uppercase-text { text-transform: uppercase; letter-spacing: 2px; }
+.underline-text { text-decoration: underline; }
+.shadow-text { color: #d77916; text-shadow: 1px 2px 3px #bbb; }
+footer { margin-top: 18px; padding: 14px; color: white; text-align: center; background: #20385e; border-radius: 8px; }

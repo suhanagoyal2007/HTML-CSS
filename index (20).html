@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Accessible College Student Portal</title>
+</head>
+<body bgcolor="#EEE8AA">
+    <header>
+        <h1>CHTKARA UNIVERSITY Student Portal</h1>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk071j8jwP8kDdS7SlSur9k6tNNOH3YlflJZCXs5ED6Q&s=10" align="right" height="300" width="400">
+
+        <p>Access your academic information and college updates.</p>
+
+        <nav >
+            <h2>Navigation Menu</h2>
+            <ul>
+                <li><a href="#main-content">Skip to Main Content</a></li>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#profile">Student Profile</a></li>
+                <li><a href="#courses">My Courses</a></li>
+                <li><a href="#timetable">Class Timetable</a></li>
+                <li><a href="#announcements">Announcements</a></li>
+                <li><a href="#feedback">Feedback Form</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main id="main-content" >
+        <section id="home" >
+            <h2 id="home-heading">Welcome to Your Dashboard</h2>
+            <p>Use this portal to view your profile, courses, timetable and college announcements.</p>
+
+            <figure>
+                <img src="college.jpg" alt="College campus building where students attend classes" width="400" height="250">
+                <figcaption>Welcome to ABC College.</figcaption>
+            </figure>
+
+            <button type="button" onclick="alert('Welcome to your student dashboard!')">
+                View Dashboard
+            </button>
+            <button type="button" onclick="alert('Please contact the college office for assistance.')">
+                Get Help
+            </button>
+        </section>
+
+        <hr>
+
+        <section id="profile" >
+            <h2 id="profile-heading">Student Profile</h2>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3ZsC5CHDZdecf8V8bjC74SUalnkEiat-t_DsUyMWzNQ&s=10" height="200" width="400" align="right">
+            <dl>
+                <dt>Student Name</dt>
+                <dd>Suhana</dd>
+
+                <dt>Roll Number</dt>
+                <dd>2610990198</dd>
+
+                <dt>Department</dt>
+                <dd>Computer Science Engineering</dd>
+
+                <dt>Semester</dt>
+                <dd>First Semester</dd>
+
+                <dt>Email Address</dt>
+                <dd>suhanagoyal2007@gmail.com</dd>
+            </dl>
+            <button type="button" onclick="alert('Profile editing is currently unavailable.')">
+                Edit Profile
+            </button>
+        </section>
+
+        <hr>
+
+        <section id="courses" >
+            <h2 id="courses-heading">My Courses</h2>
+            <img src="https://media.licdn.com/dms/image/v2/D4E12AQHgxY_CtLQn4w/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1703103765312?e=2147483647&v=beta&t=nvF4idr2cmMKRc4kgtxOgt47pAfLb8MED_DVYGC2Kn4" align = "right" height="200" width="300">
+                   <table border="1" cellpadding="8">
+                <caption>Courses for the Current Semester</caption>
+                <thead>
+                    <tr>
+                        <th >Course Code</th>
+                        <th >Course Name</th>
+                        <th >Credits</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>CSE101</td>
+                        <td>Programming in C</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>CSE102</td>
+                        <td>Web Development</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>MAT101</td>
+                        <td>Engineering Mathematics</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>FCS101</td>
+                        <td>FCS</td>
+                        <td>3</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p >Course information is displayed below.</p>
+        </section>
+
+        <hr>
+
+        <section id="timetable" >
+            <h2 id="timetable-heading">Class Timetable</h2>
+            <table border="1" cellpadding="8">
+                <caption>Weekly Class Schedule</caption>
+                <thead>
+                    <tr>
+                        <th >Day</th>
+                        <th >9:00–10:00 AM</th>
+                        <th >10:00–11:00 AM</th>
+                        <th >11:00 AM–12:00 PM</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th >Monday</th>
+                        <td>Programming in C</td>
+                        <td>Mathematics</td>
+                        <td>Web Development</td>
+                    </tr>
+                    <tr>
+                        <th >Tuesday</th>
+                        <td>FCS</td>
+                        <td>Programming in C</td>
+                        <td>Mathematics</td>
+                    </tr>
+                    <tr>
+                        <th >Wednesday</th>
+                        <td>Web Development</td>
+                        <td>FCS</td>
+                        <td>Programming in C</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="announcements" >
+            <h2 id="announcements-heading">College Announcements</h2>
+
+            <article>
+                <h3>Assignment Submission</h3>
+                <p>Submit your Web Development assignment before the deadline announced by your instructor.</p>
+            </article>
+
+            <article>
+                <h3>Upcoming Technical Fest</h3>
+                <p>All students are invited to participate in college technical events and competitions.</p>
+            </article>
+
+            <article>
+                <h3>Examination Notice</h3>
+                <p>Check the official college notice board for examination schedules and updates.</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <section id="feedback" >
+            <h2 id="feedback-heading">Student Feedback Form</h2>
+            <p>Fields marked with * are mandatory.</p>
+
+            <form >
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="student-name">Full Name *</label>
+                    <input type="text" id="student-name" name="student_name"
+                           autocomplete="name" required minlength="3" maxlength="50">
+                    <br><br>
+
+                    <label for="student-email">Email Address *</label>
+                    <input type="email" id="student-email" name="student_email" required>
+                    <br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your Feedback</legend>
+
+                    <label for="rating">How would you rate the portal? *</label>
+                    <select id="rating" name="rating" required>
+                        <option value="">Choose a rating</option>
+                        <option value="5">Excellent</option>
+                        <option value="4">Very Good</option>
+                        <option value="3">Good</option>
+                        <option value="2">Average</option>
+                        <option value="1">Poor</option>
+                    </select>
+                    <br><br>
+
+                    <label for="comments">Comments or Suggestions *</label>
+                    <textarea id="comments" name="comments" rows="5" cols="35"
+                              required minlength="5" maxlength="500"></textarea>
+                    <p id="comments-help">Enter between 5 and 500 characters.</p>
+                </fieldset>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Clear Form</button>
+            </form>
+
+            <p >
+                Please complete all required fields before submitting the form.
+            </p>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <h2>Contact and Support</h2>
+        <address>
+            Email: <a href="mailto:support@abccollege.edu">support@abccollege.edu</a>
+        </address>
+        <p>&copy; 2026 ABC College. All rights reserved.</p>
+        <a href="#main-content">Back to Main Content</a>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily News Portal</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f3f6;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: #14213d;
+    color: white;
+    padding: 16px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #fca311;
+}
+
+/* BREAKING NEWS */
+.breaking {
+    background: #e63946;
+    color: white;
+    padding: 10px 5%;
+    font-weight: bold;
+}
+
+/* MAIN LAYOUT */
+.container {
+    width: 92%;
+    max-width: 1300px;
+    margin: 22px auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+main, aside {
+    min-width: 0;
+}
+
+/* SECTION HEADINGS */
+.section-title {
+    background: #14213d;
+    color: white;
+    padding: 10px 14px;
+    margin-bottom: 12px;
+    border-left: 5px solid #fca311;
+    font-size: 19px;
+}
+
+/* FEATURED NEWS */
+.featured {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 7px #00000012;
+}
+
+.featured img {
+    width: 100%;
+    height: 290px;
+    object-fit: cover;
+    display: block;
+}
+
+.featured-content {
+    padding: 16px;
+}
+
+.featured-content h2 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.featured-content p {
+    color: #555;
+}
+
+/* LATEST NEWS */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.news-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 7px #00000012;
+    transition: transform 0.3s;
+}
+
+.news-card:hover {
+    transform: translateY(-4px);
+}
+
+.news-card img {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    display: block;
+}
+
+.news-card-content {
+    padding: 12px;
+}
+
+.news-card h3 {
+    color: #14213d;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.news-card p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* SPECIAL REPORTS */
+.report {
+    display: flex;
+    gap: 14px;
+    background: white;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    box-shadow: 0 2px 7px #00000012;
+}
+
+.report img {
+    width: 32%;
+    min-height: 125px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.report-content {
+    flex: 1;
+}
+
+.category {
+    color: #e63946;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.report h3 {
+    color: #14213d;
+    font-size: 17px;
+    margin: 3px 0;
+}
+
+.report p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* SIDEBAR */
+aside {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.sidebar-box {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 7px #00000012;
+}
+
+.sidebar-box .section-title {
+    margin-bottom: 5px;
+}
+
+.trending {
+    padding: 12px 4px;
+    border-bottom: 1px solid #ddd;
+}
+
+.trending:last-child {
+    border-bottom: none;
+}
+
+.trending h3 {
+    color: #14213d;
+    font-size: 16px;
+}
+
+.trending p {
+    font-size: 13px;
+    color: #666;
+}
+
+/* QUICK UPDATES */
+.update {
+    padding: 11px 4px;
+    border-bottom: 1px solid #ddd;
+}
+
+.update:last-child {
+    border-bottom: none;
+}
+
+.update h3 {
+    font-size: 15px;
+    color: #14213d;
+}
+
+.update p {
+    color: #666;
+    font-size: 13px;
+}
+
+/* WEATHER AND QUOTE */
+.info-box {
+    background: #14213d;
+    color: white;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.info-box h3 {
+    color: #fca311;
+    margin-bottom: 6px;
+}
+
+/* FOOTER */
+footer {
+    background: #14213d;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 20px;
+}
+
+footer p {
+    margin: 4px;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    aside {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+    }
+
+    .featured img {
+        height: 35vh;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 14px auto;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .news-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured img {
+        height: 230px;
+    }
+
+    .featured-content h2 {
+        font-size: 19px;
+    }
+
+    .news-card img {
+        height: 190px;
+    }
+
+    aside {
+        grid-template-columns: 1fr;
+    }
+
+    .report {
+        flex-direction: column;
+    }
+
+    .report img {
+        width: 100%;
+        height: 180px;
+    }
+
+    .breaking {
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>DAILY NEWS</h1>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#world">World</a>
+        <a href="#latest">Latest</a>
+        <a href="#technology">Technology</a>
+        <a href="#sports">Sports</a>
+        <a href="#business">Business</a>
+    </nav>
+</header>
+
+<!-- BREAKING NEWS -->
+<div class="breaking">
+    BREAKING NEWS: Stay connected with the latest updates from around the world!
+</div>
+
+<!-- MAIN CONTAINER -->
+<div class="container">
+
+<main id="home">
+
+    <!-- TOP HEADLINES -->
+    <h2 class="section-title">Top Headlines</h2>
+
+    <article class="featured">
+        <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200"
+             alt="Daily newspaper">
+
+        <div class="featured-content">
+            <h2>Global Developments: Important Stories Making Headlines</h2>
+            <p>
+                From international developments to scientific discoveries,
+                explore the stories shaping our world. Read detailed reports
+                and stay informed about important events.
+            </p>
+        </div>
+    </article>
+
+    <!-- LATEST NEWS -->
+    <h2 class="section-title" id="latest">Latest News</h2>
+
+    <div class="news-grid">
+
+        <article class="news-card" id="world">
+            <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?w=800"
+                 alt="World news">
+            <div class="news-card-content">
+                <h3>World News</h3>
+                <p>Explore international affairs, important events and developments across different countries.</p>
+            </div>
+        </article>
+
+        <article class="news-card" id="technology">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"
+                 alt="Technology">
+            <div class="news-card-content">
+                <h3>Technology Updates</h3>
+                <p>Discover artificial intelligence, digital innovations and the future of technology.</p>
+            </div>
+        </article>
+
+        <article class="news-card" id="sports">
+            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800"
+                 alt="Sports">
+            <div class="news-card-content">
+                <h3>Sports News</h3>
+                <p>Follow football, cricket, international tournaments and exciting sporting events.</p>
+            </div>
+        </article>
+
+        <article class="news-card" id="business">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800"
+                 alt="Business">
+            <div class="news-card-content">
+                <h3>Business News</h3>
+                <p>Read about financial markets, business strategies and economic developments.</p>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=800"
+                 alt="Education">
+            <div class="news-card-content">
+                <h3>Education News</h3>
+                <p>Get updates on education policies, online learning and new opportunities for students.</p>
+            </div>
+        </article>
+
+        <article class="news-card">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800"
+                 alt="Entertainment">
+            <div class="news-card-content">
+                <h3>Entertainment</h3>
+                <p>Explore the latest movie releases, music events and entertainment stories.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <!-- SPECIAL REPORTS -->
+    <h2 class="section-title">Special Reports & Analysis</h2>
+
+    <article class="report">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800"
+             alt="Nature">
+        <div class="report-content">
+            <span class="category">ENVIRONMENT</span>
+            <h3>Climate Change and Environmental Protection</h3>
+            <p>Explore how renewable energy, forest conservation and sustainable development can help protect our planet.</p>
+        </div>
+    </article>
+
+    <article class="report">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800"
+             alt="City development">
+        <div class="report-content">
+            <span class="category">DEVELOPMENT</span>
+            <h3>Smart Cities Transforming Urban Life</h3>
+            <p>Discover how digital infrastructure, intelligent transport and modern planning are changing cities.</p>
+        </div>
+    </article>
+
+    <article class="report">
+        <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800"
+             alt="Healthcare">
+        <div class="report-content">
+            <span class="category">HEALTHCARE</span>
+            <h3>Technology and the Future of Healthcare</h3>
+            <p>Learn how digital health services and medical innovations are improving healthcare accessibility.</p>
+        </div>
+    </article>
+
+    <article class="report">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800"
+             alt="Education">
+        <div class="report-content">
+            <span class="category">EDUCATION</span>
+            <h3>The Growing Importance of Digital Education</h3>
+            <p>Online learning platforms are helping students access educational resources and develop new skills.</p>
+        </div>
+    </article>
+
+</main>
+
+<!-- SIDEBAR -->
+<aside>
+
+    <!-- TRENDING -->
+    <section class="sidebar-box">
+        <h2 class="section-title">Trending News</h2>
+
+        <div class="trending">
+            <h3>1. Artificial Intelligence</h3>
+            <p>How AI is transforming industries and everyday life.</p>
+        </div>
+
+        <div class="trending">
+            <h3>2. Global Education</h3>
+            <p>New approaches to learning and student development.</p>
+        </div>
+
+        <div class="trending">
+            <h3>3. International Sports</h3>
+            <p>Major competitions and sporting achievements.</p>
+        </div>
+
+        <div class="trending">
+            <h3>4. Stock Markets</h3>
+            <p>Understanding financial markets and economic trends.</p>
+        </div>
+
+        <div class="trending">
+            <h3>5. Space Exploration</h3>
+            <p>Discoveries and new developments in space research.</p>
+        </div>
+
+    </section>
+
+    <!-- QUICK UPDATES -->
+    <section class="sidebar-box">
+        <h2 class="section-title">Quick Updates</h2>
+
+        <div class="update">
+            <h3>Science & Research</h3>
+            <p>Researchers continue to explore new scientific discoveries.</p>
+        </div>
+
+        <div class="update">
+            <h3>Environment</h3>
+            <p>Conservation and clean energy remain important global topics.</p>
+        </div>
+
+        <div class="update">
+            <h3>Technology</h3>
+            <p>Digital tools are changing communication and workplaces.</p>
+        </div>
+
+        <div class="update">
+            <h3>Education</h3>
+            <p>Digital classrooms provide more learning opportunities.</p>
+        </div>
+
+        <div class="update">
+            <h3>Business</h3>
+            <p>Entrepreneurship and innovation support economic growth.</p>
+        </div>
+    </section>
+
+    <!-- MOST READ -->
+    <section class="sidebar-box">
+        <h2 class="section-title">Most Read</h2>
+
+        <div class="trending">
+            <h3>Why Renewable Energy Matters</h3>
+            <p>Understanding the transition to cleaner energy sources.</p>
+        </div>
+
+        <div class="trending">
+            <h3>Future of Digital Payments</h3>
+            <p>How technology is changing financial transactions.</p>
+        </div>
+
+        <div class="trending">
+            <h3>New Learning Opportunities</h3>
+            <p>Skills and education for the modern workplace.</p>
+        </div>
+    </section>
+
+    <!-- EDITOR'S PICK -->
+    <section class="sidebar-box">
+        <h2 class="section-title">Editor's Pick</h2>
+
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800"
+             alt="Forest"
+             style="width:100%; height:170px; object-fit:cover; border-radius:6px;">
+
+        <h3 style="margin-top:8px; color:#14213d;">
+            Protecting Nature for Future Generations
+        </h3>
+
+        <p style="font-size:14px; color:#555;">
+            Discover why protecting forests, wildlife and natural
+            resources is essential for a sustainable future.
+        </p>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="info-box">
+        <h3>Daily News Newsletter</h3>
+        <p>Stay informed with important headlines, special reports and the latest updates from around the world.</p>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="info-box">
+        <h3>Today's Thought</h3>
+        <p>"Knowledge is power, and staying informed helps us make better decisions."</p>
+    </section>
+
+</aside>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <h3>DAILY NEWS PORTAL</h3>
+    <p>Your source for world, business, sports and technology news.</p>
+    <p>&copy; 2026 Daily News Portal. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
